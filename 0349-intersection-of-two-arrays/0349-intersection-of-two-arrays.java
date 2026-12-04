@@ -8,15 +8,13 @@ class Solution {
         for(int num:nums2){
             if(set.contains(num)){
                 ans.add(num);
-
             }
-
         }
-        int[] result=new int[ans.size()];
+        int [] result =new int[ans.size()];
         int i=0;
         for(int num:ans){
             result[i++]=num;
-        } 
+        }
         return result;
     }
 }
