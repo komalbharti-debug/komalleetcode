@@ -8,7 +8,7 @@ public:
         int leftmax=height[left];
         int rightmax=height[right];
          while(left<right){
-            if(leftmax<rightmax){
+            if(leftmax<=rightmax){
                 left++;
                 leftmax=max(leftmax,height[left]);
                 water+=leftmax-height[left];
