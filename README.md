@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/komalbharti-debug/komalleetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/komalbharti-debug/komalleetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0268-missing-number](https://github.com/komalbharti-debug/komalleetcode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/komalbharti-debug/komalleetcode/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/komalbharti-debug/komalleetcode/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/komalbharti-debug/komalleetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/komalbharti-debug/komalleetcode/tree/master/0703-kth-largest-element-in-a-stream) |
@@ -470,4 +471,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/komalbharti-debug/komalleetcode/tree/master/0042-trapping-rain-water) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/komalbharti-debug/komalleetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
